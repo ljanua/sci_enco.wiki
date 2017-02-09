@@ -4,10 +4,10 @@
 
 **The ERP main software areas are:**
 * [1. Sales and CRM](https://github.com/ljanua/sci_enco/wiki/I.-Sales-and-CRM)
-* 2. Purchase and Procurement
-* 3. Product Development
-* 4. Warehouse Operations
-* 5. HR
-* 6. Accounting and Finance
+* [2. Purchase and Procurement](https://github.com/ljanua/sci_enco/wiki/II.-Procurement-and-Purchasing)
+* [3. Product Development](https://github.com/ljanua/sci_enco/wiki/III.-Product-Development)
+* [4. Warehouse Operations](https://github.com/ljanua/sci_enco/wiki/IV.-Warehouse-and-Operational)
+* [5. HR](https://github.com/ljanua/sci_enco/wiki/V.-HR)
+* [6. Accounting and Finance](https://github.com/ljanua/sci_enco/wiki/VI.-Accounting-and-Finance)
 
 
