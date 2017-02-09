@@ -1,1 +1,1 @@
- [[Home| ]] [[Sales|I.-Sales-and-CRM]]
+ [[Home| ]] | [[Sales|I.-Sales-and-CRM]] | [[Purchase|II.-Procurement-and-Purchasing]] | [[New Products|III.-Product-Development]] | [[Warehouse|IV.-Warehouse-and-Operational]] | [[HR|V.-HR]] | [[Accounting|VI.-Accounting-and-Finance]]
