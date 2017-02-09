@@ -1,1 +1,1 @@
- [[my internal link|wiki]]
+ [[Home|/]]
